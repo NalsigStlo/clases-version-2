@@ -1,2 +1,2 @@
 # clases-version-2
-Chatbot de materia de Java-Clases
+Segunda version de chatbot de clases
